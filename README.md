@@ -2,15 +2,9 @@
 
 A self-hosted first-grade math game focused on counting, flexible problem solving, and independent learning.
 
-## Project status
+## Build and verification
 
-The [learning and product requirements](spec/math-adventure/requirements.md) are approved, including optional Decision Mode in R12. This repository currently contains the specification. There is no application to run yet.
-
-## Codex cloud handoff
-
-Start on `main` and read the requirements. Prepare `spec/math-adventure/design.md` for review. Cover the learning sequences, game experience, curriculum rules, scoring, persistence, parent dashboard, privacy, optional decision council, deployment and validation. Wait for design approval before writing the implementation plan. Wait for plan approval before building the app.
-
-No installation, credentials or provider access are needed for design. Use invented examples and simulated decisions. Keep the default experience fully functional without external services.
+The [requirements](spec/math-adventure/requirements.md), [design](spec/math-adventure/design.md) and [delivery plan](spec/math-adventure/tasks.md) define the approved scope. Follow the plan continuously through verification and report evidence for each requirement. Use synthetic examples, local assets and simulated provider responses. No live model spending is authorized. Replace this handoff with verified startup and operating instructions when the application is ready.
 
 ## Privacy
 
