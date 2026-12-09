@@ -1,0 +1,28 @@
+# Credentials and local configuration
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+.secrets/
+secrets/
+
+# Private source material and household data
+/*-prompt.md
+private/
+data/
+backups/
+exports/
+*.sqlite*
+*.db
+*.db-*
+*.csv
+*.log
+logs/
+
+# Local development
+.DS_Store
+node_modules/
+dist/
+coverage/
